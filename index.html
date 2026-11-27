@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mimo Gelato · Gelato artesanal feito com carinho</title>
+  <meta name="description" content="Gelateria artesanal em Manaus: morango do quintal, pistache tostado, menta com cacau e açaí da casa. Feito devagar, servido com carinho.">
+  <meta name="theme-color" content="#7D5BD4">
+  <link rel="icon" href="assets/svg/copinho-uva.svg" type="image/svg+xml">
+
+  <link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="preload" as="image" href="assets/img/copo-morango.webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ MENU ============ -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#topo" aria-label="Mimo Gelato, voltar ao início">
+      <img src="assets/svg/copinho-noite.svg" alt="" width="40" height="40">
+      <img src="assets/svg/logo-noite.svg" alt="mimo" width="116" height="43">
+    </a>
+    <nav class="nav__links" aria-label="Seções">
+      <a href="#sabores">Sabores</a>
+      <a href="#nosso-jeito">Nosso jeito</a>
+      <a href="#monte">Monte seu copinho</a>
+      <a href="#onde">Onde estamos</a>
+    </nav>
+    <a class="btn btn--primary" href="#monte">Peça agora</a>
+  </header>
+
+  <main>
+    <!-- ============ 01 · TOPO: CARROSSEL DE SABORES (rolagem) ============ -->
+    <section class="hero" id="topo" aria-label="Sabores da Mimo">
+      <div class="hero__stage">
+
+        <ul class="hero__pills" aria-label="Destaques">
+          <li>Cremoso</li><li>Artesanal</li><li>Fruta de verdade</li>
+        </ul>
+
+        <!-- Palavra gigante de cada sabor (fica atrás do copo) -->
+        <div class="hero__words" aria-hidden="true">
+          <span class="hero__word" data-i="0" data-split>Morango</span>
+          <span class="hero__word" data-i="1" data-split>Pistache</span>
+          <span class="hero__word" data-i="2" data-split>Menta</span>
+          <span class="hero__word" data-i="3" data-split>Açaí</span>
+        </div>
+
+        <!-- Ingredientes flutuando -->
+        <div class="hero__fruitlayer" aria-hidden="true">
+          <div class="hero__fruits" data-i="0">
+            <span class="fruit f1"><img src="assets/img/fruta-morango.webp" alt=""></span>
+            <span class="fruit f2"><img src="assets/img/fruta-morango.webp" alt=""></span>
+            <span class="fruit f3"><img src="assets/img/fruta-morango.webp" alt=""></span>
+            <span class="fruit f4"><img src="assets/img/fruta-morango.webp" alt=""></span>
+          </div>
+          <div class="hero__fruits" data-i="1">
+            <span class="fruit f1"><img src="assets/img/fruta-pistache.webp" alt=""></span>
+            <span class="fruit f2"><img src="assets/img/fruta-pistache.webp" alt=""></span>
+            <span class="fruit f3"><img src="assets/img/fruta-pistache.webp" alt=""></span>
+            <span class="fruit f4"><img src="assets/img/fruta-pistache.webp" alt=""></span>
+          </div>
+          <div class="hero__fruits" data-i="2">
+            <span class="fruit f1"><img src="assets/img/fruta-menta.webp" alt=""></span>
+            <span class="fruit f2"><img src="assets/img/fruta-menta.webp" alt=""></span>
+            <span class="fruit f3"><img src="assets/img/fruta-menta.webp" alt=""></span>
+            <span class="fruit f4"><img src="assets/img/fruta-menta.webp" alt=""></span>
+          </div>
+          <div class="hero__fruits" data-i="3">
+            <span class="fruit f1"><img src="assets/img/fruta-acai.webp" alt=""></span>
+            <span class="fruit f2"><img src="assets/img/fruta-acai.webp" alt=""></span>
+            <span class="fruit f3"><img src="assets/img/fruta-acai.webp" alt=""></span>
+            <span class="fruit f4"><img src="assets/img/fruta-acai.webp" alt=""></span>
+          </div>
+        </div>
+
+        <!-- Copo de cada sabor (gira no eixo Y na troca) -->
+        <div class="hero__cups">
+          <div class="hero__cup" data-i="0"><img src="assets/img/copo-morango.webp" alt="Copo da Mimo com três bolas de gelato de morango e morangos frescos"></div>
+          <div class="hero__cup" data-i="1"><img src="assets/img/copo-pistache.webp" alt="Copo da Mimo com gelato de pistache, mel e pistache picado" loading="lazy"></div>
+          <div class="hero__cup" data-i="2"><img src="assets/img/copo-menta.webp" alt="Copo da Mimo com gelato de menta e raspas de chocolate" loading="lazy"></div>
+          <div class="hero__cup" data-i="3"><img src="assets/img/copo-acai.webp" alt="Copo da Mimo com açaí, banana e granola" loading="lazy"></div>
+        </div>
+
+        <!-- Card de vidro com a informação do sabor -->
+        <div class="hero__card">
+          <div class="hero__info" data-i="0">
+            <h1 class="hero__title">Morango do quintal</h1>
+            <p>Morangos frescos batidos na hora, com pedacinhos inteiros no meio do creme.</p>
+            <div class="hero__actions"><a class="btn btn--primary btn--sm" href="#monte" data-quero="morango">Quero esse</a><span class="price">a partir de R$ 14</span></div>
+          </div>
+          <div class="hero__info" data-i="1">
+            <h2 class="hero__title">Pistache tostado</h2>
+            <p>Pistache torrado e moído aqui mesmo, com um fio de mel e casquinhas crocantes.</p>
+            <div class="hero__actions"><a class="btn btn--primary btn--sm" href="#monte" data-quero="pistache">Quero esse</a><span class="price">a partir de R$ 14</span></div>
+          </div>
+          <div class="hero__info" data-i="2">
+            <h2 class="hero__title">Menta com cacau</h2>
+            <p>Menta fresquinha com lascas de chocolate 70% que derretem na boca.</p>
+            <div class="hero__actions"><a class="btn btn--primary btn--sm" href="#monte" data-quero="menta">Quero esse</a><span class="price">a partir de R$ 14</span></div>
+          </div>
+          <div class="hero__info" data-i="3">
+            <h2 class="hero__title">Açaí da casa</h2>
+            <p>Açaí puro do Amazonas, batido com banana e coberto de granola crocante.</p>
+            <div class="hero__actions"><a class="btn btn--primary btn--sm" href="#monte" data-quero="acai">Quero esse</a><span class="price">a partir de R$ 14</span></div>
+          </div>
+        </div>
+
+        <p class="hero__hint">role para ver o próximo sabor <span aria-hidden="true">↓</span></p>
+
+        <svg class="hero__wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 40 C240 0 480 80 720 50 C960 20 1200 80 1440 38 L1440 90 L0 90 Z" fill="#EAE1F9"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ 02 · SABORES DA SEMANA ============ -->
+    <section class="sabores" id="sabores">
+      <header class="section-head" data-reveal>
+        <h2 class="h1">Um copinho para cada vontade</h2>
+        <p class="lead">Os sabores desta semana.</p>
+      </header>
+
+      <div class="flavor-list">
+        <article class="flavor-row is-left">
+          <img class="flavor-row__img" src="assets/img/mao-morango.webp" alt="Mão segurando copo de gelato de morango com morangos e biscoito" loading="lazy">
+          <svg class="flavor-row__arrow" viewBox="0 0 124 56" aria-hidden="true"><path d="M2 32 C42 2 72 12 62 42 C52 72 22 52 42 32 C62 12 102 22 120 48 M108 36 L120 48 L104 52"/></svg>
+          <div class="flavor-row__label">
+            <h3 class="h2">Morango do quintal</h3>
+            <p>Fresquinho, com pedaços de fruta.</p>
+          </div>
+        </article>
+
+        <article class="flavor-row is-right">
+          <img class="flavor-row__img" src="assets/img/mao-pistache.webp" alt="Mão segurando copo de gelato de pistache com pistache picado" loading="lazy">
+          <svg class="flavor-row__arrow" viewBox="0 0 124 56" aria-hidden="true"><path d="M122 32 C82 2 52 12 62 42 C72 72 102 52 82 32 C62 12 22 22 4 48 M16 36 L4 48 L20 52"/></svg>
+          <div class="flavor-row__label">
+            <h3 class="h2">Pistache tostado</h3>
+            <p>Crocante, salgadinho na medida.</p>
+          </div>
+        </article>
+
+        <article class="flavor-row is-left">
+          <img class="flavor-row__img" src="assets/img/mao-cupuacu.webp" alt="Mão segurando copo de gelato de cupuaçu com calda de chocolate" loading="lazy">
+          <svg class="flavor-row__arrow" viewBox="0 0 124 56" aria-hidden="true"><path d="M2 32 C42 2 72 12 62 42 C52 72 22 52 42 32 C62 12 102 22 120 48 M108 36 L120 48 L104 52"/></svg>
+          <div class="flavor-row__label">
+            <h3 class="h2">Cupuaçu cremoso</h3>
+            <p>O azedinho da Amazônia que vicia.</p>
+          </div>
+        </article>
+
+        <article class="flavor-row is-right">
+          <img class="flavor-row__img" src="assets/img/mao-acai.webp" alt="Mão segurando copo de açaí com banana e granola" loading="lazy">
+          <svg class="flavor-row__arrow" viewBox="0 0 124 56" aria-hidden="true"><path d="M122 32 C82 2 52 12 62 42 C72 72 102 52 82 32 C62 12 22 22 4 48 M16 36 L4 48 L20 52"/></svg>
+          <div class="flavor-row__label">
+            <h3 class="h2">Açaí da casa</h3>
+            <p>Puro, com banana e granola.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="center" data-reveal><a class="btn btn--outline" href="#monte">Ver todos os sabores</a></div>
+    </section>
+
+    <!-- ============ 03 · NOSSO JEITO ============ -->
+    <section class="jeito" id="nosso-jeito">
+      <div class="jeito__media" data-reveal>
+        <div class="jeito__circle" aria-hidden="true"></div>
+        <img class="jeito__cup" src="assets/img/copo-frente.webp" alt="Copo da Mimo com gelato de morango, calda de chocolate, biscoito de coração e canudinho de wafer" loading="lazy">
+        <div class="selo selo--spin jeito__selo" data-selo data-bg="#7D5BD4" data-fg="#FFF3E4" data-icon="assets/svg/copinho-manteiga.svg"></div>
+      </div>
+      <div class="jeito__text" data-reveal>
+        <h2 class="h1">Feito devagar,<br>servido com carinho</h2>
+        <p class="lead">A gente bate cada sabor em pequenas levas, todo dia, com fruta de verdade e ingredientes da região. Sem pressa e sem conservante: só o que faz um sorvete valer a pena.</p>
+        <ul class="chips">
+          <li><i style="background:#9CCB45"></i>Fruta da região</li>
+          <li><i style="background:#39BFC3"></i>Feito todo dia</li>
+          <li><i style="background:#F9C846"></i>Sem conservantes</li>
+        </ul>
+        <a class="btn btn--afeto" href="#onde">Conheça a nossa história</a>
+      </div>
+    </section>
+
+    <!-- ============ 04 · MONTE SEU COPINHO (montador; lógica em js/copinho.js) ============ -->
+    <section class="monte" id="monte">
+      <header class="section-head section-head--light" data-reveal>
+        <h2 class="h1">Monte seu copinho</h2>
+        <p class="lead">Escolha o tamanho da vontade, os sabores e as coberturas.</p>
+      </header>
+
+      <form class="builder" id="builder" data-reveal>
+        <div class="builder__steps">
+
+          <fieldset class="step">
+            <legend class="step__title"><span class="step__n" aria-hidden="true">1</span>Tamanho</legend>
+            <div class="sizes">
+              <label class="size">
+                <input type="radio" name="tamanho" value="Pequeno" data-cor="#39BFC3" data-bolas="1" data-cob="1" data-preco="14" data-escala=".8">
+                <img class="size__icon" src="assets/svg/copinho-turquesa.svg" alt="" width="56" height="56">
+                <span class="size__nome">Pequeno</span>
+                <span class="size__desc">1 bola + 1 cobertura</span>
+                <span class="size__preco">R$ 14</span>
+              </label>
+              <label class="size">
+                <input type="radio" name="tamanho" value="Médio" data-cor="#E8437C" data-bolas="2" data-cob="2" data-preco="22" data-escala=".9" checked>
+                <img class="size__icon" src="assets/svg/copinho-framboesa.svg" alt="" width="56" height="56">
+                <span class="size__nome">Médio</span>
+                <span class="size__desc">2 bolas + 2 coberturas</span>
+                <span class="size__preco">R$ 22</span>
+              </label>
+              <label class="size">
+                <input type="radio" name="tamanho" value="Grande" data-cor="#7D5BD4" data-bolas="3" data-cob="0" data-preco="28" data-escala="1">
+                <img class="size__icon" src="assets/svg/copinho-uva.svg" alt="" width="56" height="56">
+                <span class="size__nome">Grande</span>
+                <span class="size__desc">3 bolas + coberturas à vontade</span>
+                <span class="size__preco">R$ 28</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step" data-grupo="sabor">
+            <legend class="step__title"><span class="step__n" aria-hidden="true">2</span>Sabores <span class="step__conta" data-conta="sabor"></span></legend>
+            <div class="chips-opcao">
+              <label class="opcao"><input type="checkbox" name="sabor" value="morango" data-cor="#F28DB0" data-nome="morango"><i style="background:#F4A3C0"></i>Morango</label>
+              <label class="opcao"><input type="checkbox" name="sabor" value="pistache" data-cor="#B2D47A" data-nome="pistache"><i style="background:#B7DA83"></i>Pistache</label>
+              <label class="opcao"><input type="checkbox" name="sabor" value="menta" data-cor="#A6E3D3" data-nome="menta"><i style="background:#8ED9DA"></i>Menta</label>
+              <label class="opcao"><input type="checkbox" name="sabor" value="acai" data-cor="#5E2A5C" data-nome="açaí"><i style="background:#6B3A7D"></i>Açaí</label>
+              <label class="opcao"><input type="checkbox" name="sabor" value="cupuacu" data-cor="#F2DDA2" data-nome="cupuaçu"><i style="background:#F3DFA2"></i>Cupuaçu</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step" data-grupo="cob">
+            <legend class="step__title"><span class="step__n" aria-hidden="true">3</span>Coberturas <span class="step__conta" data-conta="cob"></span></legend>
+            <div class="chips-opcao">
+              <label class="opcao"><input type="checkbox" name="cob" value="calda" data-nome="calda de chocolate"><i style="background:#5A3424"></i>Calda de chocolate</label>
+              <label class="opcao"><input type="checkbox" name="cob" value="farofa" data-nome="farofa de castanha"><i style="background:#C98B4B"></i>Farofa de castanha</label>
+              <label class="opcao"><input type="checkbox" name="cob" value="granola" data-nome="granola"><i style="background:#E0AE5C"></i>Granola</label>
+              <label class="opcao"><input type="checkbox" name="cob" value="frutas" data-nome="frutas picadas"><i style="background:#E8437C"></i>Frutas picadas</label>
+              <label class="opcao"><input type="checkbox" name="cob" value="biscoito" data-nome="biscoito"><i style="background:#D9A066"></i>Biscoito</label>
+            </div>
+          </fieldset>
+        </div>
+
+        <aside class="builder__preview" aria-label="Seu copinho">
+          <svg class="copo" viewBox="0 0 240 262" role="img" aria-labelledby="copo-desc">
+            <desc id="copo-desc">Ilustração do copinho montado com os sabores e coberturas escolhidos</desc>
+            <defs>
+              <radialGradient id="copo-chao"><stop offset="0" stop-color="#14325C" stop-opacity=".28"/><stop offset="1" stop-color="#14325C" stop-opacity="0"/></radialGradient>
+              <linearGradient id="copo-luz" x1="0" x2="1">
+                <stop offset="0" stop-color="#000" stop-opacity=".28"/>
+                <stop offset=".3" stop-color="#000" stop-opacity="0"/>
+                <stop offset=".42" stop-color="#fff" stop-opacity=".28"/>
+                <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000" stop-opacity=".32"/>
+              </linearGradient>
+              <linearGradient id="copo-fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient>
+              <clipPath id="copo-recorte"><path d="M48 136 C48 145 84 151 120 151 C156 151 192 145 192 136 L170 230 C168 238 146 243 120 243 C94 243 72 238 70 230 Z"/></clipPath>
+              <linearGradient id="calda-brilho" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4A33"/><stop offset="1" stop-color="#3E2016"/></linearGradient>
+            </defs>
+            <g class="copo__todo">
+              <ellipse class="copo__chao" cx="120" cy="246" rx="78" ry="9" fill="url(#copo-chao)"/>
+              <!-- boca do copo (parte de dentro, atrás das bolas) -->
+              <ellipse class="copo__boca" cx="120" cy="136" rx="72" ry="14"/>
+              <ellipse cx="120" cy="136" rx="72" ry="14" fill="#000" opacity=".28"/>
+              <g class="copo__bolas"></g>
+              <g class="copo__cob"></g>
+              <!-- corpo de papel -->
+              <path class="copo__corpo" d="M48 136 C48 145 84 151 120 151 C156 151 192 145 192 136 L170 230 C168 238 146 243 120 243 C94 243 72 238 70 230 Z"/>
+              <g clip-path="url(#copo-recorte)" class="copo__listras">
+                <path d="M66 140 L84 246"/><path d="M93 146 L101 248"/><path d="M120 148 V250"/><path d="M147 146 L139 248"/><path d="M174 140 L156 246"/>
+              </g>
+              <path d="M48 136 C48 145 84 151 120 151 C156 151 192 145 192 136 L170 230 C168 238 146 243 120 243 C94 243 72 238 70 230 Z" fill="url(#copo-luz)"/>
+              <path d="M48 136 C48 145 84 151 120 151 C156 151 192 145 192 136 L170 230 C168 238 146 243 120 243 C94 243 72 238 70 230 Z" fill="url(#copo-fundo)"/>
+              <!-- borda enrolada do papel -->
+              <path class="copo__aba" d="M47 136 C47 146 84 152 120 152 C156 152 193 146 193 136"/>
+              <path class="copo__aba-brilho" d="M60 141 C80 147 100 149 120 149"/>
+            </g>
+          </svg>
+
+          <div class="resumo">
+            <p class="resumo__linha" id="resumo-texto">Copinho médio</p>
+            <p class="resumo__total"><span id="resumo-preco">R$ 22</span></p>
+          </div>
+          <a class="btn btn--primary builder__cta" id="pedir" href="https://wa.me/" target="_blank" rel="noopener" aria-disabled="true">Pedir no WhatsApp</a>
+          <p class="builder__aviso" id="aviso" aria-live="polite">Escolha pelo menos um sabor.</p>
+        </aside>
+      </form>
+    </section>
+
+    <!-- ============ 05 · AVALIAÇÕES E INSTAGRAM ============ -->
+    <section class="social">
+      <header class="section-head" data-reveal>
+        <h2 class="h1">Quem prova, volta</h2>
+        <p class="lead">O que a vizinhança anda dizendo.</p>
+      </header>
+
+      <div class="reviews">
+        <figure class="review" data-reveal>
+          <p class="stars" aria-label="5 de 5 estrelas">★★★★★</p>
+          <blockquote>“O de cupuaçu me lembrou a casa da minha avó. Voltei no dia seguinte.”</blockquote>
+          <figcaption><i></i>Júlia, 29</figcaption>
+        </figure>
+        <figure class="review" data-reveal>
+          <p class="stars" aria-label="5 de 5 estrelas">★★★★★</p>
+          <blockquote>“Levei as crianças e virou programa de sábado. O copinho é lindo!”</blockquote>
+          <figcaption><i></i>Rafael, 37</figcaption>
+        </figure>
+        <figure class="review" data-reveal>
+          <p class="stars" aria-label="5 de 5 estrelas">★★★★★</p>
+          <blockquote>“Açaí de verdade, sem exagero de açúcar. Finalmente.”</blockquote>
+          <figcaption><i></i>Bia, 24</figcaption>
+        </figure>
+      </div>
+
+      <div class="insta">
+        <h2 class="h2 insta__title">Siga a gente no Instagram</h2>
+        <div class="insta__grid">
+          <a href="#" aria-label="Foto no Instagram: pai e filha tomando gelato"><img src="assets/img/insta-1.jpg" alt="Pai e filha tomando gelato na Mimo" loading="lazy"></a>
+          <a href="#" aria-label="Foto no Instagram: vitrine de sabores"><img src="assets/img/insta-2.jpg" alt="Vitrine com gelatos de menta, açaí, cupuaçu, morango e pistache" loading="lazy"></a>
+          <a href="#" aria-label="Foto no Instagram: copinho na rua"><img src="assets/img/insta-3.jpg" alt="Mão segurando copo de gelato de morango numa rua colorida" loading="lazy"></a>
+          <a href="#" aria-label="Foto no Instagram: amigas dividindo gelato"><img src="assets/img/insta-4.jpg" alt="Duas amigas rindo e dividindo gelato de morango e pistache" loading="lazy"></a>
+          <a href="#" aria-label="Foto no Instagram: quatro sabores"><img src="assets/img/insta-5.jpg" alt="Quatro copinhos de gelato vistos de cima sobre fundo lilás" loading="lazy"></a>
+        </div>
+        <div class="center"><a class="btn btn--outline" href="#">Seguir @mimogelato</a></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 · ONDE ESTAMOS ============ -->
+    <section class="onde" id="onde">
+      <div class="onde__text" data-reveal>
+        <h2 class="h1">Passa aqui pra<br>buscar o seu Mimo</h2>
+        <p class="lead">Rua 10 de Julho, 450 · Centro, Manaus – AM</p>
+        <p class="lead">Terça a domingo · 13h às 22h</p>
+        <div class="onde__actions">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&destination=Rua%2010%20de%20Julho%2C%20450%2C%20Centro%2C%20Manaus%20-%20AM" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn--outline" href="https://wa.me/" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+      </div>
+      <div class="onde__map" data-reveal>
+        <iframe title="Mapa: Rua 10 de Julho, 450, Centro, Manaus" src="https://www.google.com/maps?q=Rua%2010%20de%20Julho%2C%20450%2C%20Centro%2C%20Manaus%20-%20AM&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 07 · RODAPÉ ============ -->
+  <footer class="footer">
+    <svg class="footer__wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L1440 0 L1440 18 C1200 48 960 0 720 26 C480 52 240 6 0 34 Z" fill="#39BFC3"/></svg>
+    <div class="footer__top">
+      <a class="footer__brand" href="#topo" aria-label="Mimo Gelato, voltar ao início">
+        <img src="assets/svg/copinho-noite.svg" alt="" width="84" height="84">
+        <img src="assets/svg/logo-creme.svg" alt="mimo" width="190" height="71">
+      </a>
+      <div class="footer__col">
+        <h3>A Mimo</h3>
+        <a href="#sabores">Sabores</a><a href="#nosso-jeito">Nosso jeito</a><a href="#monte">Monte seu copinho</a>
+      </div>
+      <div class="footer__col">
+        <h3>Fale com a gente</h3>
+        <a href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a><a href="#">Instagram</a><a href="mailto:contato@mimogelato.com">contato@mimogelato.com</a>
+      </div>
+      <div class="footer__col">
+        <h3>Horários</h3>
+        <span>Terça a domingo</span><span>13h às 22h</span>
+      </div>
+    </div>
+    <div class="footer__selos" aria-hidden="true">
+      <div class="selo selo--hover" data-selo data-bg="#FFF3E4" data-fg="#14325C" data-icon="assets/svg/copinho-noite.svg"></div>
+      <div class="selo selo--hover" data-selo data-bg="#7D5BD4" data-fg="#FFF3E4" data-icon="assets/svg/copinho-manteiga.svg"></div>
+      <div class="selo selo--hover" data-selo data-bg="#39BFC3" data-fg="#FFF3E4" data-icon="assets/svg/copinho-turquesa.svg"></div>
+      <div class="selo selo--hover" data-selo data-bg="#F9C846" data-fg="#14325C" data-icon="assets/svg/copinho-noite.svg"></div>
+    </div>
+    <p class="footer__copy">© 2026 Mimo Gelato · projeto conceitual de portfólio</p>
+  </footer>
+
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/copinho.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-25T21:24:10.579Z",
+        "reason": "agent judgment: the only flagged shadows are navy (--noite) offset elevation shadows on buttons and the builder card, not zero-offset halos"
+      },
+      {
+        "rule": "overused-font",
+        "value": "fraunces",
+        "createdAt": "2026-11-25T21:24:23.736Z",
+        "reason": "project evidence: Fraunces is the title face of the Mimo brand library from Figma (css/style.css tokens, self-hosted)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-25T21:24:23.874Z",
+        "reason": "project evidence: --creme #FFF3E4 is a named token of the Mimo brand library from Figma, used with uva/turquesa/manteiga"
+      }
+    ]
+  }
+}
